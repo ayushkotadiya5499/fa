@@ -7,11 +7,11 @@ import os
 load_dotenv()
 
 
-model=ChatOpenAI(model="gpt-3.5-turbo", temperature=0.9)
+model=ChatOpenAI(model="gpt-4o-mini", temperature=0.8)
 
 prompt=PromptTemplate(template="""
                
-    give me answer of this question: {question} """,
+    give me answer of this question: {question} in less than 50 words.""",
     input_variables=["question"],
     validate_template=True)
 
